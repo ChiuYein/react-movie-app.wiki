@@ -49,7 +49,8 @@ Components in the movie details:
 * Book The Movie Button: This will lead to external website
  
 **Technologies used**:
-*[React](https://reactjs.org/)
-*[React Popup](https://react-popup.elazizi.com/) (Apply when user click Movie Details Button)
+
+* [React](https://reactjs.org/)
+* [React Popup](https://react-popup.elazizi.com/) (Apply when user click Movie Details Button)
 
 
